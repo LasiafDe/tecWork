@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "type": "car",
+    "color": "red",
+    "size": "medium",
+    "luxurious": true
+  },
+  {
+    "id": "2",
+    "type": "bike",
+    "color": "black",
+    "size": "small",
+    "luxurious": false
+  },
+  {
+    "id": "3",
+    "type": "bus",
+    "color": "yellow",
+    "size": "large",
+    "luxurious": false
+  }
+]
